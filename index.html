@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polski Kebab Landing</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@100..800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Only visible on mobile -->
+    <div id="video-scroll-container" class="mobile-only">
+        <div class="canvas-wrapper">
+            <canvas id="video-canvas"></canvas>
+            <div id="scroll-indicator">
+                <span>Scroll to find out</span>
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <polyline points="19 12 12 19 5 12"></polyline>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- The actual website content that follows the video -->
+    <main id="main-content">
+        <div class="coming-soon-container">
+            <header class="header">
+                <div class="logo">
+                    <img src="Polski kebab logo transparent.png" alt="Polski DOner Kebab">
+                </div>
+            </header>
+
+            <div class="hero-content">
+                <h1 class="hero-title">കോവൂർ നെ <span class="hero-title-1">PO-LISH </span> ചെയ്യുന്നത് ഞങ്ങളാണ്
+                </h1>
+                <p class="hero-subtitle">
+                    Get ready, Kovoor is about to be taken over by our flavor in...
+                </p>
+
+                <div class="countdown-wrapper">
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="cd-days">14</span>
+                        <span class="countdown-label">DAYS</span>
+                    </div>
+                    <span class="countdown-separator">:</span>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="cd-hours">08</span>
+                        <span class="countdown-label">HOURS</span>
+                    </div>
+                    <span class="countdown-separator">:</span>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="cd-minutes">45</span>
+                        <span class="countdown-label">MINUTES</span>
+                    </div>
+                </div>
+
+                <div class="launch-date-badge">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
+                    <span>LAUNCH DATE: MAY 14, 2026</span>
+                </div>
+            </div>
+
+            <footer class="footer">
+                <a href="https://polskidonerkebab.com/" style="text-decoration: none; width: 100%;">
+                    <button class="notify-btn">
+                        Visit Us
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+                </a>
+                <p class="footer-text">Launching very soon</p>
+            </footer>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
